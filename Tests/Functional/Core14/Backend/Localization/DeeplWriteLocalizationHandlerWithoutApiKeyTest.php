@@ -19,6 +19,7 @@ use WebVision\DeeplWrite\Tests\Functional\Helper\AbstractDeepLTestCase;
 final class DeeplWriteLocalizationHandlerWithoutApiKeyTest extends AbstractDeepLTestCase
 {
     protected array $testExtensionsToLoad = [
+        'web-vision/deeplcom-deepl-php',
         'web-vision/deepl-base',
         'web-vision/deepl-write',
     ];

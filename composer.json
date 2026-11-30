@@ -12,6 +12,7 @@
         "web-vision/deeplcom-deepl-php": "1.19.1@dev"
     },
     "require-dev": {
+        "b13/container": "^3.2 || ^4.0",
         "friendsofphp/php-cs-fixer": "^3.70",
         "helmich/typo3-typoscript-lint": "^3.1.0",
         "phpstan/phpstan": "^2.1.42",

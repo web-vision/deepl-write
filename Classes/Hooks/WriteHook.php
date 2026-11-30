@@ -9,6 +9,7 @@ use TYPO3\CMS\Backend\Utility\BackendUtility;
 use TYPO3\CMS\Core\DataHandling\DataHandler;
 use TYPO3\CMS\Core\Site\SiteFinder;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
+use TYPO3\CMS\Core\Utility\MathUtility;
 use WebVision\DeeplWrite\Domain\Enum\RephraseToneDeepL;
 use WebVision\DeeplWrite\Domain\Enum\RephraseWritingStyleDeepL;
 use WebVision\DeeplWrite\FieldType\FieldTypeRegistry;
@@ -45,7 +46,7 @@ final class WriteHook
 
         $recordId = $dataHandler->localize($table, (int)$id, $value);
         // localization went wrong
-        if ($recordId === false) {
+        if (!MathUtility::canBeInterpretedAsInteger($recordId)) {
             return;
         }
 
@@ -53,15 +54,14 @@ final class WriteHook
         if ($originalRecord === null) {
             return;
         }
-        $translatedRecord = BackendUtility::getRecordLocalization($table, (int)$id, $value);
-
+        $translatedRecord = BackendUtility::getRecord($table, (int)$recordId);
         if ($translatedRecord === null) {
             return;
         }
 
         $this->processRecordFieldsAndUpdate(
             $table,
-            array_pop($translatedRecord),
+            $translatedRecord,
             $originalRecord,
             $value
         );

@@ -1,0 +1,12 @@
+"be_users",,,,,,,,,
+,"uid","pid","username","admin",,,,,
+,1,0,"admin",1,,,,,
+"pages",,,,,,,,,
+,"uid","pid","sys_language_uid","title",,,,,
+,1,0,0,"Root",,,,,
+"tt_content",,,,,,,,,
+,"uid","pid","sorting","sys_language_uid","colPos","CType","tx_container_parent","header","bodytext"
+,1,1,256,0,0,"test_container_2cols",0,"Outer container",""
+,2,1,512,0,200,"text",1,"Left column text","Text in the left column"
+,3,1,768,0,201,"test_container_2cols",1,"Inner container",""
+,4,1,1024,0,200,"text",3,"Nested text","Text in the nested container"

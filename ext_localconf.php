@@ -1,6 +1,8 @@
 <?php
 
 use TYPO3\CMS\Core\Core\Environment;
+use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
+use WebVision\DeeplWrite\Hooks\ContainerChildrenWriteHook;
 use WebVision\DeeplWrite\Hooks\PageRendererHook;
 use WebVision\DeeplWrite\Hooks\WriteHook;
 
@@ -20,6 +22,11 @@ if (!class_exists(\Org\Heigl\Hyphenator\Hyphenator::class)) {
 (static function (): void {
     $GLOBALS['TYPO3_CONF_VARS']['SC_OPTIONS']['t3lib/class.t3lib_tcemain.php']['processCmdmapClass']['deeplWrite'] =
         WriteHook::class;
+
+    if (ExtensionManagementUtility::isLoaded('container')) {
+        $GLOBALS['TYPO3_CONF_VARS']['SC_OPTIONS']['t3lib/class.t3lib_tcemain.php']['processCmdmapClass']['deeplWriteContainerChildren'] =
+            ContainerChildrenWriteHook::class;
+    }
 
     $GLOBALS['TYPO3_CONF_VARS']['RTE']['Presets']['deeplwrite']
         = 'EXT:deepl_write/Configuration/RTE/DeeplWritePreset.yaml';

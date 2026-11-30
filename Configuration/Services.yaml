@@ -6,3 +6,9 @@ services:
 
   WebVision\DeeplWrite\:
     resource: '../Classes/*'
+
+  WebVision\DeeplWrite\Hooks\ContainerChildrenWriteHook:
+    public: true
+    arguments:
+      # EXT:container is optional: null without it, the hook is then not registered either.
+      $containerFactory: '@?B13\Container\Domain\Factory\ContainerFactory'

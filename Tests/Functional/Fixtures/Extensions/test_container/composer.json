@@ -1,0 +1,14 @@
+{
+    "name": "web-vision/deepl-write-test-container",
+    "description": "Registers a container content element for the functional tests of deepl-write",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "b13/container": "*"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "test_container"
+        }
+    }
+}

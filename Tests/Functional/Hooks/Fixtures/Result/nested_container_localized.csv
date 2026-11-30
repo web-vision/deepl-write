@@ -1,0 +1,10 @@
+"tt_content",,,,,,,,
+,"uid","pid","sys_language_uid","l18n_parent","colPos","CType","tx_container_parent","header"
+,1,1,0,0,0,"test_container_2cols",0,"Outer container"
+,2,1,0,0,200,"text",1,"Left column text"
+,3,1,0,0,201,"test_container_2cols",1,"Inner container"
+,4,1,0,0,200,"text",3,"Nested text"
+,5,1,1,1,0,"test_container_2cols",0,"Protonenstrahl"
+,6,1,1,2,200,"text",1,"Protonenstrahl"
+,7,1,1,3,201,"test_container_2cols",1,"Protonenstrahl"
+,8,1,1,4,200,"text",3,"Protonenstrahl"

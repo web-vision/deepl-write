@@ -72,8 +72,8 @@ Prerequisites:
 ```bash
 echo '>> Create release based on configuration' ; \
   RELEASE_BRANCH='1' ; \
-  RELEASE_VERSION='1.0.4' ; \
-  DEV_VERSION='1.0.5' ; \
+  RELEASE_VERSION='1.0.5' ; \
+  DEV_VERSION='1.0.6' ; \
   echo ">> Checkout branches" && \
   git checkout main && \
   git fetch --all && \

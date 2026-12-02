@@ -33,7 +33,7 @@
             "web-dir": ".Build/Web",
             "cms-package-dir": "{$vendor-dir}/typo3/cms",
             "app-dir": ".Build",
-            "version": "1.0.5"
+            "version": "1.0.6-dev"
         },
         "branch-alias": {
             "1.x-dev": "1.0.x-dev"
